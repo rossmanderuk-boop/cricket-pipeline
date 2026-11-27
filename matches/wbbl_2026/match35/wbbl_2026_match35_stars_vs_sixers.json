@@ -17,7 +17,7 @@
     "gender": "female",
     "match_type": "T20",
     "outcome": {
-      "winner": "Sydney Sixers",
+      "winner": "Sydney Sixers Women",
       "by": {
         "wickets": 6
       }
@@ -29,12 +29,12 @@
     "season": "2026/27",
     "team_type": "club",
     "toss": {
-      "winner": "Melbourne Stars",
+      "winner": "Melbourne Stars Women",
       "decision": "bat"
     },
     "venue": "North Sydney Oval, Sydney",
     "players": {
-      "Melbourne Stars": [
+      "Melbourne Stars Women": [
         "Amy Jones",
         "Meg Lanning",
         "Carly Leeson",
@@ -47,7 +47,7 @@
         "Maisy Gibson",
         "Sophie Day"
       ],
-      "Sydney Sixers": [
+      "Sydney Sixers Women": [
         "Ellyse Perry",
         "Sophia Dunkley",
         "Melie Kerr",
@@ -65,13 +65,13 @@
       "people": {}
     },
     "teams": [
-      "Melbourne Stars",
-      "Sydney Sixers"
+      "Melbourne Stars Women",
+      "Sydney Sixers Women"
     ]
   },
   "innings": [
     {
-      "team": "Melbourne Stars",
+      "team": "Melbourne Stars Women",
       "overs": [
         {
           "over": 0,
@@ -79,7 +79,7 @@
             {
               "batter": "Amy Jones",
               "bowler": "Caoimhe Bray",
-              "non_striker": "Amy Jones",
+              "non_striker": "Meg Lanning",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -89,7 +89,7 @@
             {
               "batter": "Amy Jones",
               "bowler": "Caoimhe Bray",
-              "non_striker": "Amy Jones",
+              "non_striker": "Meg Lanning",
               "runs": {
                 "batter": 2,
                 "extras": 0,
@@ -99,7 +99,7 @@
             {
               "batter": "Amy Jones",
               "bowler": "Caoimhe Bray",
-              "non_striker": "Amy Jones",
+              "non_striker": "Meg Lanning",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -109,7 +109,7 @@
             {
               "batter": "Amy Jones",
               "bowler": "Caoimhe Bray",
-              "non_striker": "Amy Jones",
+              "non_striker": "Meg Lanning",
               "runs": {
                 "batter": 4,
                 "extras": 0,
@@ -119,7 +119,7 @@
             {
               "batter": "Amy Jones",
               "bowler": "Caoimhe Bray",
-              "non_striker": "Amy Jones",
+              "non_striker": "Meg Lanning",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -129,7 +129,7 @@
             {
               "batter": "Amy Jones",
               "bowler": "Caoimhe Bray",
-              "non_striker": "Amy Jones",
+              "non_striker": "Meg Lanning",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -1530,7 +1530,7 @@
       ]
     },
     {
-      "team": "Sydney Sixers",
+      "team": "Sydney Sixers Women",
       "overs": [
         {
           "over": 0,
@@ -1538,7 +1538,7 @@
             {
               "batter": "Ellyse Perry",
               "bowler": "Rhys McKenna",
-              "non_striker": "Ellyse Perry",
+              "non_striker": "Sophia Dunkley",
               "runs": {
                 "batter": 1,
                 "extras": 0,

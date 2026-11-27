@@ -12,7 +12,7 @@ JSON_PATH = os.path.join(_HERE, 'wbbl_2026_match36_scorchers_vs_hurricanes.json'
 
 # expected_by_team[batting_team][batter] = (runs, balls, fours, sixes, status_substring)
 EXPECTED_BATTING = {
-    'Perth Scorchers': {
+    'Perth Scorchers Women': {
         'Beth Mooney': (7, 6, 1, 0, 'caught'),
         'Ines Mckeon': (21, 16, 4, 0, 'caught'),
         'Chloe Piparo': (7, 7, 1, 0, 'caught'),
@@ -22,7 +22,7 @@ EXPECTED_BATTING = {
         'Chloe Ainsworth': (24, 18, 2, 1, 'not out'),
         'Taneale Peschel': (13, 7, 2, 0, 'not out'),
     },
-    'Hobart Hurricanes': {
+    'Hobart Hurricanes Women': {
         'Lizelle Lee': (4, 4, 1, 0, 'caught'),
         'Kate Pelle': (2, 8, 0, 0, 'caught'),
         'Rachel Trenaman': (15, 19, 2, 0, 'caught'),
@@ -36,7 +36,7 @@ EXPECTED_BATTING = {
 
 # expected_bowling[batting_team][bowler] = (overs, runs, wickets)
 EXPECTED_BOWLING = {
-    'Perth Scorchers': {  # bowled by Hobart Hurricanes
+    'Perth Scorchers Women': {  # bowled by Hobart Hurricanes
         'Lauren Smith': (3.0, 36, 0),
         'Nicola Carey': (3.0, 26, 1),
         'Hayley Silver-Holmes': (3.0, 20, 1),
@@ -44,7 +44,7 @@ EXPECTED_BOWLING = {
         'Molly Strano': (4.0, 25, 1),
         'Isabella Malgioglio': (3.0, 19, 2),
     },
-    'Hobart Hurricanes': {  # bowled by Perth Scorchers
+    'Hobart Hurricanes Women': {  # bowled by Perth Scorchers
         'Chloe Ainsworth': (4.0, 18, 1),
         'Sophie Devine': (3.0, 23, 1),
         'Ruby Strange': (3.0, 25, 0),
@@ -55,23 +55,23 @@ EXPECTED_BOWLING = {
 }
 
 EXPECTED_EXTRAS = {
-    'Perth Scorchers': {'byes': 2, 'legbyes': 1, 'noballs': 1, 'wides': 12},
-    'Hobart Hurricanes': {'byes': 4, 'legbyes': 4, 'wides': 5},
+    'Perth Scorchers Women': {'byes': 2, 'legbyes': 1, 'noballs': 1, 'wides': 12},
+    'Hobart Hurricanes Women': {'byes': 4, 'legbyes': 4, 'wides': 5},
 }
 
-EXPECTED_TOTALS = {'Perth Scorchers': (167, 6), 'Hobart Hurricanes': (150, 6)}
+EXPECTED_TOTALS = {'Perth Scorchers Women': (167, 6), 'Hobart Hurricanes Women': (150, 6)}
 
 # (batting_team, player_out) -> fielder(s) expected from the scorecard
 EXPECTED_FIELDERS = {
-    ('Perth Scorchers', 'Beth Mooney'): ['Maddy Green'],
-    ('Perth Scorchers', 'Ines Mckeon'): ['Chinelle Henry'],
-    ('Perth Scorchers', 'Chloe Piparo'): ['Linsey Smith'],
-    ('Perth Scorchers', 'Sophie Devine'): ['Molly Strano'],
-    ('Perth Scorchers', 'Freya Kemp'): ['Lauren Smith'],
-    ('Hobart Hurricanes', 'Lizelle Lee'): ['Ruby Strange'],
-    ('Hobart Hurricanes', 'Kate Pelle'): ['Mikayla Hinkley'],
-    ('Hobart Hurricanes', 'Rachel Trenaman'): ['Sophie Devine'],
-    ('Hobart Hurricanes', 'Chinelle Henry'): ['Ruby Strange'],
+    ('Perth Scorchers Women', 'Beth Mooney'): ['Maddy Green'],
+    ('Perth Scorchers Women', 'Ines Mckeon'): ['Chinelle Henry'],
+    ('Perth Scorchers Women', 'Chloe Piparo'): ['Linsey Smith'],
+    ('Perth Scorchers Women', 'Sophie Devine'): ['Molly Strano'],
+    ('Perth Scorchers Women', 'Freya Kemp'): ['Lauren Smith'],
+    ('Hobart Hurricanes Women', 'Lizelle Lee'): ['Ruby Strange'],
+    ('Hobart Hurricanes Women', 'Kate Pelle'): ['Mikayla Hinkley'],
+    ('Hobart Hurricanes Women', 'Rachel Trenaman'): ['Sophie Devine'],
+    ('Hobart Hurricanes Women', 'Chinelle Henry'): ['Ruby Strange'],
 }
 
 

@@ -12,7 +12,7 @@ JSON_PATH = os.path.join(_HERE, 'wbbl_2026_match34_thunder_vs_strikers.json')
 
 # expected_by_team[batting_team][batter] = (runs, balls, fours, sixes, status_substring)
 EXPECTED_BATTING = {
-    'Sydney Thunder': {
+    'Sydney Thunder Women': {
         'Phoebe Litchfield': (121, 67, 15, 5, 'not out'),
         'Tahlia Wilson': (38, 24, 7, 1, 'caught'),
         'Anika Learoyd': (5, 3, 1, 0, 'bowled'),
@@ -20,7 +20,7 @@ EXPECTED_BATTING = {
         'Laura Harris': (20, 7, 1, 2, 'caught'),
         'Nadine de Klerk': (2, 2, 0, 0, 'not out'),
     },
-    'Adelaide Strikers': {
+    'Adelaide Strikers Women': {
         'Maia Bouchier': (16, 9, 4, 0, 'caught'),
         'Emma de Broughe': (28, 20, 4, 0, 'lbw'),
         'Laura Wolvaardt': (60, 34, 9, 1, 'caught'),
@@ -31,7 +31,7 @@ EXPECTED_BATTING = {
 
 # expected_bowling[batting_team][bowler] = (overs, runs, wickets)
 EXPECTED_BOWLING = {
-    'Sydney Thunder': {  # bowled by Adelaide Strikers
+    'Sydney Thunder Women': {  # bowled by Adelaide Strikers
         'Eleanor Larosa': (4.0, 50, 0),
         'Megan Schutt': (3.0, 47, 1),
         'Ella Wilson': (4.0, 34, 1),
@@ -39,7 +39,7 @@ EXPECTED_BOWLING = {
         'Tahlia McGrath': (4.0, 34, 1),
         'Anesu Mushangwe': (2.0, 28, 1),
     },
-    'Adelaide Strikers': {  # bowled by Sydney Thunder
+    'Adelaide Strikers Women': {  # bowled by Sydney Thunder
         'Samantha Bates': (4.0, 34, 1),
         'Nicola Hancock': (4.0, 50, 1),
         'Lauren Bell': (4.0, 65, 0),
@@ -50,11 +50,11 @@ EXPECTED_BOWLING = {
 }
 
 EXPECTED_EXTRAS = {
-    'Sydney Thunder': {'noballs': 1, 'wides': 6},
-    'Adelaide Strikers': {'legbyes': 1, 'noballs': 2, 'wides': 5},
+    'Sydney Thunder Women': {'noballs': 1, 'wides': 6},
+    'Adelaide Strikers Women': {'legbyes': 1, 'noballs': 2, 'wides': 5},
 }
 
-EXPECTED_TOTALS = {'Sydney Thunder': (240, 4), 'Adelaide Strikers': (233, 3)}
+EXPECTED_TOTALS = {'Sydney Thunder Women': (240, 4), 'Adelaide Strikers Women': (233, 3)}
 
 
 def overs_to_balls(overs_str):

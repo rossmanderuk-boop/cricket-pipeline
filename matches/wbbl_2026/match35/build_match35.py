@@ -2,7 +2,7 @@
 build_match35.py - WBBL 2026/27, 35th Match (night), Melbourne Stars vs Sydney Sixers,
 North Sydney Oval, Sydney, 2026-11-26.
 
-Team names follow Cricsheet's WBBL convention (no "Women" suffix). Name normalisation is
+Team names use the "<Team> Women" form, matching the earlier WBBL manual_jsons on Drive. Name normalisation is
 team-aware (TEAM1_MAP / TEAM2_MAP). The Stars have two bowlers named "Gibson" (Dani and
 Maisy); the commentary only says "Gibson", so BOWLER_OVERRIDES pins each of their overs to
 the right player, taken from the bowling-figure snapshots after each over.
@@ -20,8 +20,8 @@ _HERE = os.path.dirname(__file__)
 INNINGS1_FILE = os.path.join(_HERE, 'innings1.txt')   # Melbourne Stars (batted first)
 INNINGS2_FILE = os.path.join(_HERE, 'innings2.txt')   # Sydney Sixers (chased)
 
-TEAM1_NAME = 'Melbourne Stars'
-TEAM2_NAME = 'Sydney Sixers'
+TEAM1_NAME = 'Melbourne Stars Women'
+TEAM2_NAME = 'Sydney Sixers Women'
 
 TEAM1_XI = [
     'Amy Jones', 'Meg Lanning', 'Carly Leeson', 'Naomi Stalenberg', 'Zoe Samuel',
@@ -78,12 +78,12 @@ MATCH_INFO = {
     'event': {'name': "Women's Big Bash League", 'match_number': 35},
     'gender': 'female',
     'match_type': 'T20',
-    'outcome': {'winner': 'Sydney Sixers', 'by': {'wickets': 6}},
+    'outcome': {'winner': 'Sydney Sixers Women', 'by': {'wickets': 6}},
     'overs': 20,
     'player_of_match': ['Ellyse Perry'],
     'season': '2026/27',
     'team_type': 'club',
-    'toss': {'winner': 'Melbourne Stars', 'decision': 'bat'},
+    'toss': {'winner': 'Melbourne Stars Women', 'decision': 'bat'},
     'venue': 'North Sydney Oval, Sydney',
 }
 
@@ -119,7 +119,22 @@ def build_innings(deliveries, team_name):
     over_cursor = -1
     cur = None
 
-    for d in deliveries:
+    dismissed = set()
+    batted_order = []
+    xi = TEAM1_XI if team_name == TEAM1_NAME else TEAM2_XI
+
+    def find_partner(i, current):
+        # The other batter at the crease hasn't faced yet: look ahead for the next new name,
+        # as striker or as a dismissed player (e.g. non-striker run out before facing).
+        for f in deliveries[i:]:
+            cands = [f['batter']] + ([f['wicket']['player_out']] if f['wicket'] else [])
+            for c in cands:
+                if c != current and c not in dismissed and c not in pair:
+                    return c
+        # Never appears again (innings ended): next unused name in the XI.
+        return next((p for p in xi if p not in batted_order and p != current), None)
+
+    for i, d in enumerate(deliveries):
         if d['over'] != over_cursor:
             if cur is not None:
                 over_list.append({'over': over_cursor, 'deliveries': cur})
@@ -132,6 +147,13 @@ def build_innings(deliveries, team_name):
                 pair.append(batter)
             else:
                 pair[-1] = batter
+        if len(pair) < 2:
+            partner = find_partner(i, batter)
+            if partner:
+                pair.append(partner)
+        for p in pair:
+            if p not in batted_order:
+                batted_order.append(p)
         non_striker = next((p for p in pair if p != batter), batter)
 
         extras = {}
@@ -153,6 +175,7 @@ def build_innings(deliveries, team_name):
             if w.get('fielder'):
                 wk['fielders'] = [{'name': n} for n in w['fielder'].split('/')]
             deliv['wickets'] = [wk]
+            dismissed.add(w['player_out'])
             if w['player_out'] in pair:
                 pair.remove(w['player_out'])
 

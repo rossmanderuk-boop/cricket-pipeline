@@ -17,7 +17,7 @@
     "gender": "female",
     "match_type": "T20",
     "outcome": {
-      "winner": "Sydney Thunder",
+      "winner": "Sydney Thunder Women",
       "by": {
         "runs": 7
       }
@@ -29,12 +29,12 @@
     "season": "2026/27",
     "team_type": "club",
     "toss": {
-      "winner": "Adelaide Strikers",
+      "winner": "Adelaide Strikers Women",
       "decision": "field"
     },
     "venue": "North Sydney Oval, Sydney",
     "players": {
-      "Sydney Thunder": [
+      "Sydney Thunder Women": [
         "Phoebe Litchfield",
         "Tahlia Wilson",
         "Anika Learoyd",
@@ -47,7 +47,7 @@
         "Lauren Bell",
         "Samantha Bates"
       ],
-      "Adelaide Strikers": [
+      "Adelaide Strikers Women": [
         "Maia Bouchier",
         "Emma de Broughe",
         "Laura Wolvaardt",
@@ -65,13 +65,13 @@
       "people": {}
     },
     "teams": [
-      "Sydney Thunder",
-      "Adelaide Strikers"
+      "Sydney Thunder Women",
+      "Adelaide Strikers Women"
     ]
   },
   "innings": [
     {
-      "team": "Sydney Thunder",
+      "team": "Sydney Thunder Women",
       "overs": [
         {
           "over": 0,
@@ -79,7 +79,7 @@
             {
               "batter": "Phoebe Litchfield",
               "bowler": "Eleanor Larosa",
-              "non_striker": "Phoebe Litchfield",
+              "non_striker": "Tahlia Wilson",
               "runs": {
                 "batter": 4,
                 "extras": 0,
@@ -89,7 +89,7 @@
             {
               "batter": "Phoebe Litchfield",
               "bowler": "Eleanor Larosa",
-              "non_striker": "Phoebe Litchfield",
+              "non_striker": "Tahlia Wilson",
               "runs": {
                 "batter": 1,
                 "extras": 0,
@@ -746,7 +746,7 @@
             {
               "batter": "Phoebe Litchfield",
               "bowler": "Tahlia McGrath",
-              "non_striker": "Phoebe Litchfield",
+              "non_striker": "Heather Knight",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -756,7 +756,7 @@
             {
               "batter": "Phoebe Litchfield",
               "bowler": "Tahlia McGrath",
-              "non_striker": "Phoebe Litchfield",
+              "non_striker": "Heather Knight",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -766,7 +766,7 @@
             {
               "batter": "Phoebe Litchfield",
               "bowler": "Tahlia McGrath",
-              "non_striker": "Phoebe Litchfield",
+              "non_striker": "Heather Knight",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -776,7 +776,7 @@
             {
               "batter": "Phoebe Litchfield",
               "bowler": "Tahlia McGrath",
-              "non_striker": "Phoebe Litchfield",
+              "non_striker": "Heather Knight",
               "runs": {
                 "batter": 4,
                 "extras": 0,
@@ -786,7 +786,7 @@
             {
               "batter": "Phoebe Litchfield",
               "bowler": "Tahlia McGrath",
-              "non_striker": "Phoebe Litchfield",
+              "non_striker": "Heather Knight",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -796,7 +796,7 @@
             {
               "batter": "Phoebe Litchfield",
               "bowler": "Tahlia McGrath",
-              "non_striker": "Phoebe Litchfield",
+              "non_striker": "Heather Knight",
               "runs": {
                 "batter": 1,
                 "extras": 0,
@@ -811,7 +811,7 @@
             {
               "batter": "Phoebe Litchfield",
               "bowler": "Eleanor Larosa",
-              "non_striker": "Phoebe Litchfield",
+              "non_striker": "Heather Knight",
               "runs": {
                 "batter": 1,
                 "extras": 0,
@@ -1238,7 +1238,7 @@
             {
               "batter": "Phoebe Litchfield",
               "bowler": "Tahlia McGrath",
-              "non_striker": "Phoebe Litchfield",
+              "non_striker": "Laura Harris",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -1248,7 +1248,7 @@
             {
               "batter": "Phoebe Litchfield",
               "bowler": "Tahlia McGrath",
-              "non_striker": "Phoebe Litchfield",
+              "non_striker": "Laura Harris",
               "runs": {
                 "batter": 4,
                 "extras": 0,
@@ -1258,7 +1258,7 @@
             {
               "batter": "Phoebe Litchfield",
               "bowler": "Tahlia McGrath",
-              "non_striker": "Phoebe Litchfield",
+              "non_striker": "Laura Harris",
               "runs": {
                 "batter": 1,
                 "extras": 0,
@@ -1454,7 +1454,7 @@
       ]
     },
     {
-      "team": "Adelaide Strikers",
+      "team": "Adelaide Strikers Women",
       "overs": [
         {
           "over": 0,
@@ -1462,7 +1462,7 @@
             {
               "batter": "Maia Bouchier",
               "bowler": "Samantha Bates",
-              "non_striker": "Maia Bouchier",
+              "non_striker": "Emma de Broughe",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -1472,7 +1472,7 @@
             {
               "batter": "Maia Bouchier",
               "bowler": "Samantha Bates",
-              "non_striker": "Maia Bouchier",
+              "non_striker": "Emma de Broughe",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -1482,7 +1482,7 @@
             {
               "batter": "Maia Bouchier",
               "bowler": "Samantha Bates",
-              "non_striker": "Maia Bouchier",
+              "non_striker": "Emma de Broughe",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -1492,7 +1492,7 @@
             {
               "batter": "Maia Bouchier",
               "bowler": "Samantha Bates",
-              "non_striker": "Maia Bouchier",
+              "non_striker": "Emma de Broughe",
               "runs": {
                 "batter": 4,
                 "extras": 0,
@@ -1502,7 +1502,7 @@
             {
               "batter": "Maia Bouchier",
               "bowler": "Samantha Bates",
-              "non_striker": "Maia Bouchier",
+              "non_striker": "Emma de Broughe",
               "runs": {
                 "batter": 4,
                 "extras": 0,
@@ -1512,7 +1512,7 @@
             {
               "batter": "Maia Bouchier",
               "bowler": "Samantha Bates",
-              "non_striker": "Maia Bouchier",
+              "non_striker": "Emma de Broughe",
               "runs": {
                 "batter": 4,
                 "extras": 0,

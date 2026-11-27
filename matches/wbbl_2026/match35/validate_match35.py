@@ -12,7 +12,7 @@ JSON_PATH = os.path.join(_HERE, 'wbbl_2026_match35_stars_vs_sixers.json')
 
 # expected_by_team[batting_team][batter] = (runs, balls, fours, sixes, status_substring)
 EXPECTED_BATTING = {
-    'Melbourne Stars': {
+    'Melbourne Stars Women': {
         'Amy Jones': (10, 9, 2, 0, 'caught'),
         'Meg Lanning': (23, 22, 4, 0, 'caught'),
         'Carly Leeson': (4, 5, 1, 0, 'lbw'),
@@ -23,7 +23,7 @@ EXPECTED_BATTING = {
         'Georgia Prestwidge': (22, 13, 4, 0, 'not out'),
         'Rhys McKenna': (6, 8, 1, 0, 'not out'),
     },
-    'Sydney Sixers': {
+    'Sydney Sixers Women': {
         'Ellyse Perry': (84, 60, 11, 2, 'not out'),
         'Sophia Dunkley': (4, 3, 1, 0, 'caught'),
         'Melie Kerr': (14, 16, 2, 0, 'lbw'),
@@ -35,7 +35,7 @@ EXPECTED_BATTING = {
 
 # expected_bowling[batting_team][bowler] = (overs, runs, wickets)
 EXPECTED_BOWLING = {
-    'Melbourne Stars': {  # bowled by Sydney Sixers
+    'Melbourne Stars Women': {  # bowled by Sydney Sixers
         'Caoimhe Bray': (4.0, 21, 1),
         'Lauren Cheatle': (4.0, 24, 0),
         'Melie Kerr': (4.0, 38, 1),
@@ -43,7 +43,7 @@ EXPECTED_BOWLING = {
         'Frankie Nicklin': (1.0, 12, 1),
         'Sarah Coyte': (3.0, 24, 1),
     },
-    'Sydney Sixers': {  # bowled by Melbourne Stars
+    'Sydney Sixers Women': {  # bowled by Melbourne Stars
         'Rhys McKenna': (4.0, 31, 2),
         'Sophie Day': (4.0, 17, 1),
         'Charlie Dean': (3.4, 38, 0),
@@ -54,11 +54,11 @@ EXPECTED_BOWLING = {
 }
 
 EXPECTED_EXTRAS = {
-    'Melbourne Stars': {'legbyes': 6, 'wides': 10},
-    'Sydney Sixers': {'legbyes': 1, 'noballs': 1, 'wides': 7},
+    'Melbourne Stars Women': {'legbyes': 6, 'wides': 10},
+    'Sydney Sixers Women': {'legbyes': 1, 'noballs': 1, 'wides': 7},
 }
 
-EXPECTED_TOTALS = {'Melbourne Stars': (160, 7), 'Sydney Sixers': (161, 4)}
+EXPECTED_TOTALS = {'Melbourne Stars Women': (160, 7), 'Sydney Sixers Women': (161, 4)}
 
 
 def overs_to_balls(overs_str):

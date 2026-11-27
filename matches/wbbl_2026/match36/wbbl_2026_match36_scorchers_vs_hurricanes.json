@@ -17,7 +17,7 @@
     "gender": "female",
     "match_type": "T20",
     "outcome": {
-      "winner": "Perth Scorchers",
+      "winner": "Perth Scorchers Women",
       "by": {
         "runs": 17
       }
@@ -29,12 +29,12 @@
     "season": "2026/27",
     "team_type": "club",
     "toss": {
-      "winner": "Hobart Hurricanes",
+      "winner": "Hobart Hurricanes Women",
       "decision": "field"
     },
     "venue": "Western Australia Cricket Association Ground, Perth",
     "players": {
-      "Perth Scorchers": [
+      "Perth Scorchers Women": [
         "Beth Mooney",
         "Ines Mckeon",
         "Chloe Piparo",
@@ -47,7 +47,7 @@
         "Amy Edgar",
         "Ruby Strange"
       ],
-      "Hobart Hurricanes": [
+      "Hobart Hurricanes Women": [
         "Lizelle Lee",
         "Kate Pelle",
         "Rachel Trenaman",
@@ -65,13 +65,13 @@
       "people": {}
     },
     "teams": [
-      "Perth Scorchers",
-      "Hobart Hurricanes"
+      "Perth Scorchers Women",
+      "Hobart Hurricanes Women"
     ]
   },
   "innings": [
     {
-      "team": "Perth Scorchers",
+      "team": "Perth Scorchers Women",
       "overs": [
         {
           "over": 0,
@@ -79,7 +79,7 @@
             {
               "batter": "Beth Mooney",
               "bowler": "Lauren Smith",
-              "non_striker": "Beth Mooney",
+              "non_striker": "Ines Mckeon",
               "runs": {
                 "batter": 1,
                 "extras": 0,
@@ -220,7 +220,7 @@
             {
               "batter": "Ines Mckeon",
               "bowler": "Hayley Silver-Holmes",
-              "non_striker": "Ines Mckeon",
+              "non_striker": "Chloe Piparo",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -230,7 +230,7 @@
             {
               "batter": "Ines Mckeon",
               "bowler": "Hayley Silver-Holmes",
-              "non_striker": "Ines Mckeon",
+              "non_striker": "Chloe Piparo",
               "runs": {
                 "batter": 1,
                 "extras": 0,
@@ -1521,7 +1521,7 @@
       ]
     },
     {
-      "team": "Hobart Hurricanes",
+      "team": "Hobart Hurricanes Women",
       "overs": [
         {
           "over": 0,
@@ -1529,7 +1529,7 @@
             {
               "batter": "Lizelle Lee",
               "bowler": "Chloe Ainsworth",
-              "non_striker": "Lizelle Lee",
+              "non_striker": "Kate Pelle",
               "runs": {
                 "batter": 4,
                 "extras": 0,
@@ -1539,7 +1539,7 @@
             {
               "batter": "Lizelle Lee",
               "bowler": "Chloe Ainsworth",
-              "non_striker": "Lizelle Lee",
+              "non_striker": "Kate Pelle",
               "runs": {
                 "batter": 0,
                 "extras": 0,
@@ -1549,7 +1549,7 @@
             {
               "batter": "Lizelle Lee",
               "bowler": "Chloe Ainsworth",
-              "non_striker": "Lizelle Lee",
+              "non_striker": "Kate Pelle",
               "runs": {
                 "batter": 0,
                 "extras": 1,
@@ -2669,7 +2669,7 @@
             {
               "batter": "Maddy Green",
               "bowler": "Ruby Strange",
-              "non_striker": "Maddy Green",
+              "non_striker": "Chinelle Henry",
               "runs": {
                 "batter": 4,
                 "extras": 0,
@@ -2679,7 +2679,7 @@
             {
               "batter": "Maddy Green",
               "bowler": "Ruby Strange",
-              "non_striker": "Maddy Green",
+              "non_striker": "Chinelle Henry",
               "runs": {
                 "batter": 1,
                 "extras": 0,
