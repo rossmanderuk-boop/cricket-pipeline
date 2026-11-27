@@ -101,7 +101,22 @@ def build_innings(deliveries, team_name):
     over_cursor = -1
     cur = None
 
-    for d in deliveries:
+    dismissed = set()
+    batted_order = []
+    xi = TEAM1_XI if team_name == TEAM1_NAME else TEAM2_XI
+
+    def find_partner(i, current):
+        # The other batter at the crease hasn't faced yet: look ahead for the next new name,
+        # as striker or as a dismissed player (e.g. non-striker run out before facing).
+        for f in deliveries[i:]:
+            cands = [f['batter']] + ([f['wicket']['player_out']] if f['wicket'] else [])
+            for c in cands:
+                if c != current and c not in dismissed and c not in pair:
+                    return c
+        # Never appears again (innings ended): next unused name in the XI.
+        return next((p for p in xi if p not in batted_order and p != current), None)
+
+    for i, d in enumerate(deliveries):
         if d['over'] != over_cursor:
             if cur is not None:
                 over_list.append({'over': over_cursor, 'deliveries': cur})
@@ -114,6 +129,13 @@ def build_innings(deliveries, team_name):
                 pair.append(batter)
             else:
                 pair[-1] = batter
+        if len(pair) < 2:
+            partner = find_partner(i, batter)
+            if partner:
+                pair.append(partner)
+        for p in pair:
+            if p not in batted_order:
+                batted_order.append(p)
         non_striker = next((p for p in pair if p != batter), batter)
 
         extras = {}
@@ -135,6 +157,7 @@ def build_innings(deliveries, team_name):
             if w.get('fielder'):
                 wk['fielders'] = [{'name': n} for n in w['fielder'].split('/')]
             deliv['wickets'] = [wk]
+            dismissed.add(w['player_out'])
             if w['player_out'] in pair:
                 pair.remove(w['player_out'])
 
