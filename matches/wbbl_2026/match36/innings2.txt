@@ -1,0 +1,256 @@
+Hobart Hurricanes Women innings (target 168)
+
+0.1
+Ainsworth to Lee, FOUR runs
+0.2
+Ainsworth to Lee, no run
+0.3
+Ainsworth to Lee, 1 leg bye
+0.4
+Ainsworth to Pelle, no run
+0.5
+Ainsworth to Pelle, no run
+0.6
+Ainsworth to Pelle, 1 run
+1.1
+Devine to Pelle, 1 run
+1.2
+Devine to Lee, OUT
+Lizelle Lee c Strange b Devine 4 (4b 1x4 0x6 6m) SR: 100
+1.3
+Devine to Trenaman, no run
+1.4
+Devine to Trenaman, no run
+1.5
+Devine to Trenaman, no run
+1.6
+Devine to Trenaman, no run
+2.1
+Ainsworth to Pelle, no run
+2.2
+Ainsworth to Pelle, no run
+2.3
+Ainsworth to Pelle, no run
+2.4
+Ainsworth to Pelle, OUT
+Kate Pelle c Hinkley b Ainsworth 2 (8b 0x4 0x6 11m) SR: 25
+2.5
+Ainsworth to Carey, no run
+2.6
+Ainsworth to Carey, 1 run
+3.1
+Devine to Carey, 1 run
+3.2
+Devine to Trenaman, 1 wide
+3.2
+Devine to Trenaman, 1 run
+3.3
+Devine to Carey, 1 run
+3.4
+Devine to Trenaman, no run
+3.5
+Devine to Trenaman, 1 wide
+3.5
+Devine to Trenaman, FOUR runs
+3.6
+Devine to Trenaman, no run
+4.1
+Ainsworth to Carey, FOUR runs
+4.2
+Ainsworth to Carey, 1 run
+4.3
+Ainsworth to Trenaman, 1 leg bye
+4.4
+Ainsworth to Carey, no run
+4.5
+Ainsworth to Carey, no run
+4.6
+Ainsworth to Carey, 1 run
+5.1
+Strange to Carey, 1 wide
+5.1
+Strange to Carey, no run
+5.2
+Strange to Carey, 2 wide
+5.2
+Strange to Trenaman, 2 runs
+5.3
+Strange to Trenaman, 1 run
+5.4
+Strange to Carey, no run
+5.5
+Strange to Carey, 1 run
+5.6
+Strange to Trenaman, 1 run
+6.1
+Mills to Trenaman, 1 run
+6.2
+Mills to Carey, 1 run
+6.3
+Mills to Trenaman, 1 leg bye
+6.4
+Mills to Carey, 2 runs
+6.5
+Mills to Carey, 1 run
+6.6
+Mills to Trenaman, 1 run
+7.1
+Edgar to Trenaman, FOUR runs
+7.2
+Edgar to Trenaman, no run
+7.3
+Edgar to Trenaman, no run
+7.4
+Edgar to Trenaman, OUT
+Rachel Trenaman c Devine b Edgar 15 (19b 2x4 0x6 25m) SR: 78.94
+7.5
+Edgar to Green, no run
+7.6
+Edgar to Green, 1 run
+8.1
+Peschel to Green, no run
+8.2
+Peschel to Green, 1 run
+8.3
+Peschel to Carey, 1 run
+8.4
+Peschel to Green, no run
+8.5
+Peschel to Green, no run
+8.6
+Peschel to Green, 1 run
+9.1
+Strange to Green, no run
+9.2
+Strange to Green, no run
+9.3
+Strange to Green, no run
+9.4
+Strange to Green, FOUR runs
+9.5
+Strange to Green, no run
+9.6
+Strange to Green, no run
+10.1
+Peschel to Carey, FOUR runs
+10.2
+Peschel to Carey, 1 run
+10.3
+Peschel to Green, 1 run
+10.4
+Peschel to Carey, no run
+10.5
+Peschel to Carey, no run
+10.6
+Peschel to Carey, no run
+11.1
+Edgar to Green, FOUR runs
+11.2
+Edgar to Green, SIX runs
+11.3
+Edgar to Green, 1 run
+11.4
+Edgar to Carey, 1 run
+11.5
+Edgar to Green, 1 run
+11.6
+Edgar to Carey, FOUR runs
+12.1
+Devine to Green, 1 run
+12.2
+Devine to Carey, 2 runs
+12.3
+Devine to Carey, 1 run
+12.4
+Devine to Green, 1 run
+12.5
+Devine to Carey, FOUR runs
+12.6
+Devine to Carey, FOUR runs
+13.1
+Mills to Green, 1 run
+13.2
+Mills to Carey, FOUR runs
+13.3
+Mills to Carey, FOUR runs
+13.4
+Mills to Carey, 1 run
+13.5
+Mills to Green, 1 run
+13.6
+Mills to Carey, 1 run
+14.1
+Ainsworth to Carey, no run
+14.2
+Ainsworth to Carey, 2 runs
+14.3
+Ainsworth to Carey, 1 run
+14.4
+Ainsworth to Green, 1 run
+14.5
+Ainsworth to Carey, no run
+14.6
+Ainsworth to Carey, 2 runs
+15.1
+Peschel to Green, 1 run
+15.2
+Peschel to Carey, 2 runs
+15.3
+Peschel to Carey, 1 run
+15.4
+Peschel to Green, 2 runs
+15.5
+Peschel to Green, 1 run
+15.6
+Peschel to Carey, OUT
+Nicola Carey b Peschel 54 (39b 7x4 0x6 55m) SR: 138.46
+16.1
+Strange to Green, FOUR runs
+16.2
+Strange to Green, 1 run
+16.3
+Strange to Henry, 1 run
+16.4
+Strange to Green, 1 leg bye
+16.5
+Strange to Henry, 1 run
+16.6
+Strange to Green, SIX runs
+17.1
+Mills to Henry, 1 run
+17.2
+Mills to Green, OUT
+Maddy Green b Mills 40 (31b 3x4 2x6 41m) SR: 129.03
+17.3
+Mills to Silver-Holmes, no run
+17.4
+Mills to Silver-Holmes, 1 run
+17.5
+Mills to Henry, no run
+17.6
+Mills to Henry, 1 run
+18.1
+Peschel to Henry, OUT
+Chinelle Henry c Strange b Peschel 4 (6b 0x4 0x6 9m) SR: 66.66
+18.2
+Peschel to Lauren Smith, 4 byes
+18.3
+Peschel to Lauren Smith, FOUR runs
+18.4
+Peschel to Lauren Smith, 2 runs
+18.5
+Peschel to Lauren Smith, 1 run
+18.6
+Peschel to Silver-Holmes, 1 run
+19.1
+Mills to Silver-Holmes, no run
+19.2
+Mills to Silver-Holmes, no run
+19.3
+Mills to Silver-Holmes, 1 run
+19.4
+Mills to Lauren Smith, 1 run
+19.5
+Mills to Silver-Holmes, 1 run
+19.6
+Mills to Lauren Smith, SIX runs

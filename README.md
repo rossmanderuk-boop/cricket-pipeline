@@ -20,7 +20,7 @@ I spent 23 years as an in-play sports betting trader specialising in cricket. Co
 
 ## Example output
 
-This repo currently includes matches from the 2026 Carribean Premier League (CPL) 9 matches, so far. 
+This repo currently includes matches from the 2026 Carribean Premier League (CPL) 9 matches, so far, and the 2026/27 Women's Big Bash League (WBBL) 3 matches (34-36), so far, in `matches/wbbl_2026/`.
 
 Each match folder contains a single JSON file structured as:
 
