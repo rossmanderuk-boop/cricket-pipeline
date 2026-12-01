@@ -1,0 +1,236 @@
+Brisbane Heat Women innings (target 162)
+
+0.1
+Ainsworth to Knott, no run
+0.2
+Ainsworth to Knott, no run
+0.3
+Ainsworth to Knott, no run
+0.4
+Ainsworth to Knott, 1 run
+0.5
+Ainsworth to Harris, no run
+0.6
+Ainsworth to Harris, no run
+1.1
+Devine to Knott, no run
+1.2
+Devine to Knott, 1 run
+1.3
+Devine to Harris, no run
+1.4
+Devine to Harris, no run
+1.5
+Devine to Harris, 1 run
+1.6
+Devine to Knott, FOUR runs
+2.1
+Ainsworth to Harris, FOUR runs
+2.2
+Ainsworth to Harris, 1 run
+2.3
+Ainsworth to Knott, no run
+2.4
+Ainsworth to Knott, no run
+2.5
+Ainsworth to Knott, no run
+2.6
+Ainsworth to Knott, no run
+3.1
+Devine to Harris, no run
+3.2
+Devine to Harris, 1 wide
+3.2
+Devine to Harris, no run
+3.3
+Devine to Harris, 1 leg bye
+3.4
+Devine to Knott, FOUR runs
+3.5
+W
+Devine to Knott, OUT
+Charli Knott c Ainsworth b Devine 10 (13b 2x4 0x6 15m) SR: 76.92
+3.6
+Devine to Redmayne, 1 run
+4.1
+King to Redmayne, no run
+4.2
+King to Redmayne, 1 run
+4.3
+King to Harris, no run
+4.4
+King to Harris, no run
+4.5
+King to Harris, SIX runs
+4.6
+King to Harris, no run
+5.1
+Strange to Redmayne, FOUR runs
+5.2
+Strange to Redmayne, no run
+5.3
+Strange to Redmayne, 1 run
+5.4
+Strange to Harris, SIX runs
+5.5
+Strange to Harris, 1 run
+5.6
+Strange to Redmayne, 2 runs
+6.1
+Peschel to Harris, FOUR runs
+6.2
+Peschel to Harris, no run
+6.3
+Peschel to Harris, 1 run
+6.4
+Peschel to Redmayne, 1 run
+6.5
+Peschel to Harris, 2 runs
+6.6
+Peschel to Harris, 1 run
+7.1
+Ainsworth to Harris, no run
+7.2
+Ainsworth to Harris, no run
+7.3
+Ainsworth to Harris, no run
+7.4
+Ainsworth to Harris, 1 run
+7.5
+Ainsworth to Redmayne, no run
+7.6
+Ainsworth to Redmayne, 1 run
+8.1
+Peschel to Redmayne, FOUR runs
+8.2
+Peschel to Redmayne, FOUR runs
+8.3
+Peschel to Redmayne, 2 runs
+8.4
+Peschel to Redmayne, 1 run
+8.5
+Peschel to Harris, 1 run
+8.6
+Peschel to Redmayne, 1 run
+9.1
+Mills to Redmayne, 1 run
+9.2
+Mills to Harris, 1 wide
+9.2
+Mills to Harris, 1 run
+9.3
+Mills to Redmayne, FOUR runs
+9.4
+Mills to Redmayne, 1 run
+9.5
+Mills to Harris, 1 run
+9.6
+Mills to Redmayne, FOUR runs
+10.1
+King to Harris, 1 run
+10.2
+King to Redmayne, 1 run
+10.3
+King to Harris, FOUR runs
+10.4
+King to Harris, 1 run
+10.5
+King to Redmayne, 1 run
+10.6
+W
+King to Harris, OUT
+Grace Harris b King 37 (32b 3x4 2x6 49m) SR: 115.62
+11.1
+Ainsworth to Redmayne, FOUR runs
+11.2
+Ainsworth to Redmayne, no run
+11.3
+Ainsworth to Redmayne, 1 run
+11.4
+Ainsworth to O Prendergast, no run
+11.5
+Ainsworth to O Prendergast, 2 runs
+11.6
+Ainsworth to O Prendergast, 2 runs
+12.1
+Mills to Redmayne, 2 runs
+12.2
+Mills to Redmayne, no run
+12.3
+Mills to Redmayne, FOUR runs
+12.4
+Mills to Redmayne, 1 run
+12.5
+Mills to O Prendergast, no run
+12.6
+Mills to O Prendergast, no run
+13.1
+King to Redmayne, no run
+13.2
+King to Redmayne, FOUR runs
+13.3
+King to Redmayne, 1 run
+13.4
+King to O Prendergast, 1 run
+13.5
+King to Redmayne, FOUR runs
+13.6
+King to Redmayne, FOUR runs
+14.1
+Devine to O Prendergast, 1 run
+14.2
+Devine to Redmayne, FOUR runs
+14.3
+Devine to Redmayne, 1 run
+14.4
+Devine to O Prendergast, no run
+14.5
+Devine to O Prendergast, 1 wide
+14.5
+Devine to O Prendergast, 1 run
+14.6
+Devine to Redmayne, no run
+15.1
+Strange to O Prendergast, FOUR runs
+15.2
+Strange to O Prendergast, 2 runs
+15.3
+Strange to O Prendergast, no run
+15.4
+Strange to O Prendergast, FOUR runs
+15.5
+Strange to O Prendergast, 2 runs
+15.6
+Strange to O Prendergast, no run
+16.1
+King to Redmayne, no run
+16.2
+King to Redmayne, 1 run
+16.3
+King to O Prendergast, 1 run
+16.4
+King to Redmayne, FOUR runs
+16.5
+King to Redmayne, 1 run
+16.6
+King to O Prendergast, 2 runs
+17.1
+Mills to Redmayne, 1 run
+17.2
+Mills to O Prendergast, 1 run
+17.3
+Mills to Redmayne, 1 run
+17.4
+Mills to O Prendergast, no run
+17.5
+Mills to O Prendergast, FOUR runs
+17.6
+Mills to O Prendergast, FOUR runs
+18.1
+Devine to Redmayne, FOUR runs
+18.2
+Devine to Redmayne, 1 run
+18.3
+Devine to O Prendergast, no run
+18.4
+Devine to O Prendergast, 2 runs
