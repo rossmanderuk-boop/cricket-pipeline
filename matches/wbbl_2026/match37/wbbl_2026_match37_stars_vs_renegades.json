@@ -1,0 +1,1354 @@
+{
+  "meta": {
+    "data_version": "1.2.0",
+    "revision": 1,
+    "source_note": "Reconstructed from ball-by-ball commentary + scorecard. Not an official Cricsheet file. Cross-validate all figures against the scorecard before use."
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Melbourne",
+    "dates": [
+      "2026-11-28"
+    ],
+    "event": {
+      "name": "Women's Big Bash League",
+      "match_number": 37
+    },
+    "gender": "female",
+    "match_type": "T20",
+    "outcome": {
+      "winner": "Melbourne Renegades Women",
+      "by": {
+        "wickets": 5
+      },
+      "method": "D/L"
+    },
+    "overs": 8,
+    "player_of_match": [
+      "Chloe Tryon"
+    ],
+    "season": "2026/27",
+    "team_type": "club",
+    "toss": {
+      "winner": "Melbourne Renegades Women",
+      "decision": "field"
+    },
+    "venue": "Junction Oval, Melbourne",
+    "officials": {
+      "umpires": [
+        "Clare Haysom",
+        "Louise Broadfoot"
+      ],
+      "tv_umpires": [
+        "Chris Grant"
+      ],
+      "reserve_umpires": [
+        "Ashfaq Ali"
+      ],
+      "match_referees": [
+        "Kent Hannam"
+      ]
+    },
+    "players": {
+      "Melbourne Stars Women": [
+        "Meg Lanning",
+        "Amy Jones",
+        "Dani Gibson",
+        "Naomi Stalenberg",
+        "Zoe Samuel",
+        "Rhys McKenna",
+        "Charlie Dean",
+        "Georgia Prestwidge",
+        "Kim Garth",
+        "Maisy Gibson",
+        "Sophie Day"
+      ],
+      "Melbourne Renegades Women": [
+        "Tess Flintoff",
+        "Hayley Matthews",
+        "Georgia Wareham",
+        "Sophie Molineux",
+        "Chloe Tryon",
+        "Deandra Dottin",
+        "Nicole Faltum",
+        "Courtney Webb",
+        "Annie Wikman",
+        "Milly Illingworth",
+        "Tayla Vlaeminck"
+      ]
+    },
+    "registry": {
+      "people": {}
+    },
+    "teams": [
+      "Melbourne Stars Women",
+      "Melbourne Renegades Women"
+    ]
+  },
+  "innings": [
+    {
+      "team": "Melbourne Stars Women",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              },
+              "extras": {
+                "wides": 1
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "batter": "Amy Jones",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              },
+              "extras": {
+                "wides": 1
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "batter": "Amy Jones",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Tayla Vlaeminck",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "batter": "Amy Jones",
+              "bowler": "Georgia Wareham",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Georgia Wareham",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Georgia Wareham",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Georgia Wareham",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Georgia Wareham",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Georgia Wareham",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "batter": "Amy Jones",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Sophie Molineux",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              },
+              "extras": {
+                "wides": 1
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Milly Illingworth",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "batter": "Amy Jones",
+              "bowler": "Hayley Matthews",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Hayley Matthews",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Hayley Matthews",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Hayley Matthews",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Hayley Matthews",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Hayley Matthews",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "batter": "Amy Jones",
+              "bowler": "Georgia Wareham",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Georgia Wareham",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Amy Jones",
+              "bowler": "Georgia Wareham",
+              "non_striker": "Meg Lanning",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Georgia Wareham",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Meg Lanning",
+              "bowler": "Georgia Wareham",
+              "non_striker": "Amy Jones",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "team": "Melbourne Renegades Women",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "batter": "Tess Flintoff",
+              "bowler": "Kim Garth",
+              "non_striker": "Hayley Matthews",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Hayley Matthews",
+              "bowler": "Kim Garth",
+              "non_striker": "Tess Flintoff",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Tess Flintoff",
+              "bowler": "Kim Garth",
+              "non_striker": "Hayley Matthews",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Tess Flintoff",
+              "bowler": "Kim Garth",
+              "non_striker": "Hayley Matthews",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Hayley Matthews",
+              "bowler": "Kim Garth",
+              "non_striker": "Tess Flintoff",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Tess Flintoff",
+              "bowler": "Kim Garth",
+              "non_striker": "Hayley Matthews",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "batter": "Hayley Matthews",
+              "bowler": "Rhys McKenna",
+              "non_striker": "Tess Flintoff",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Hayley Matthews",
+              "bowler": "Rhys McKenna",
+              "non_striker": "Tess Flintoff",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Hayley Matthews",
+              "bowler": "Rhys McKenna",
+              "non_striker": "Tess Flintoff",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              },
+              "extras": {
+                "legbyes": 1
+              }
+            },
+            {
+              "batter": "Tess Flintoff",
+              "bowler": "Rhys McKenna",
+              "non_striker": "Hayley Matthews",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "kind": "bowled",
+                  "player_out": "Tess Flintoff"
+                }
+              ]
+            },
+            {
+              "batter": "Georgia Wareham",
+              "bowler": "Rhys McKenna",
+              "non_striker": "Hayley Matthews",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "kind": "caught",
+                  "player_out": "Georgia Wareham",
+                  "fielders": [
+                    {
+                      "name": "Amy Jones"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "batter": "Sophie Molineux",
+              "bowler": "Rhys McKenna",
+              "non_striker": "Hayley Matthews",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "batter": "Hayley Matthews",
+              "bowler": "Georgia Prestwidge",
+              "non_striker": "Sophie Molineux",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Sophie Molineux",
+              "bowler": "Georgia Prestwidge",
+              "non_striker": "Hayley Matthews",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              },
+              "extras": {
+                "wides": 1
+              }
+            },
+            {
+              "batter": "Sophie Molineux",
+              "bowler": "Georgia Prestwidge",
+              "non_striker": "Hayley Matthews",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Hayley Matthews",
+              "bowler": "Georgia Prestwidge",
+              "non_striker": "Sophie Molineux",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Hayley Matthews",
+              "bowler": "Georgia Prestwidge",
+              "non_striker": "Sophie Molineux",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "batter": "Hayley Matthews",
+              "bowler": "Georgia Prestwidge",
+              "non_striker": "Sophie Molineux",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Hayley Matthews",
+              "bowler": "Georgia Prestwidge",
+              "non_striker": "Sophie Molineux",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "batter": "Sophie Molineux",
+              "bowler": "Charlie Dean",
+              "non_striker": "Hayley Matthews",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Hayley Matthews",
+              "bowler": "Charlie Dean",
+              "non_striker": "Sophie Molineux",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Sophie Molineux",
+              "bowler": "Charlie Dean",
+              "non_striker": "Hayley Matthews",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "kind": "caught",
+                  "player_out": "Sophie Molineux",
+                  "fielders": [
+                    {
+                      "name": "Georgia Prestwidge"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Charlie Dean",
+              "non_striker": "Hayley Matthews",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Hayley Matthews",
+              "bowler": "Charlie Dean",
+              "non_striker": "Chloe Tryon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "kind": "caught",
+                  "player_out": "Hayley Matthews",
+                  "fielders": [
+                    {
+                      "name": "Rhys McKenna"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "batter": "Deandra Dottin",
+              "bowler": "Charlie Dean",
+              "non_striker": "Chloe Tryon",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Kim Garth",
+              "non_striker": "Deandra Dottin",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Kim Garth",
+              "non_striker": "Deandra Dottin",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Kim Garth",
+              "non_striker": "Deandra Dottin",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              },
+              "extras": {
+                "wides": 1
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Kim Garth",
+              "non_striker": "Deandra Dottin",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              },
+              "extras": {
+                "wides": 1
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Kim Garth",
+              "non_striker": "Deandra Dottin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Deandra Dottin",
+              "bowler": "Kim Garth",
+              "non_striker": "Chloe Tryon",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Deandra Dottin",
+              "bowler": "Kim Garth",
+              "non_striker": "Chloe Tryon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Kim Garth",
+              "non_striker": "Deandra Dottin",
+              "runs": {
+                "batter": 4,
+                "extras": 1,
+                "total": 5
+              },
+              "extras": {
+                "noballs": 1
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Kim Garth",
+              "non_striker": "Deandra Dottin",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              },
+              "extras": {
+                "wides": 1
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Kim Garth",
+              "non_striker": "Deandra Dottin",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              },
+              "extras": {
+                "wides": 1
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Kim Garth",
+              "non_striker": "Deandra Dottin",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "batter": "Deandra Dottin",
+              "bowler": "Sophie Day",
+              "non_striker": "Chloe Tryon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Sophie Day",
+              "non_striker": "Deandra Dottin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Deandra Dottin",
+              "bowler": "Sophie Day",
+              "non_striker": "Chloe Tryon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Sophie Day",
+              "non_striker": "Deandra Dottin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Deandra Dottin",
+              "bowler": "Sophie Day",
+              "non_striker": "Chloe Tryon",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "kind": "bowled",
+                  "player_out": "Deandra Dottin"
+                }
+              ]
+            },
+            {
+              "batter": "Nicole Faltum",
+              "bowler": "Sophie Day",
+              "non_striker": "Chloe Tryon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "batter": "Nicole Faltum",
+              "bowler": "Charlie Dean",
+              "non_striker": "Chloe Tryon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Charlie Dean",
+              "non_striker": "Nicole Faltum",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Charlie Dean",
+              "non_striker": "Nicole Faltum",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Charlie Dean",
+              "non_striker": "Nicole Faltum",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Charlie Dean",
+              "non_striker": "Nicole Faltum",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Charlie Dean",
+              "non_striker": "Nicole Faltum",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Sophie Day",
+              "non_striker": "Nicole Faltum",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Sophie Day",
+              "non_striker": "Nicole Faltum",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Nicole Faltum",
+              "bowler": "Sophie Day",
+              "non_striker": "Chloe Tryon",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Sophie Day",
+              "non_striker": "Nicole Faltum",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "batter": "Chloe Tryon",
+              "bowler": "Sophie Day",
+              "non_striker": "Nicole Faltum",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        }
+      ],
+      "target": {
+        "overs": 8,
+        "runs": 100
+      }
+    }
+  ]
+}
